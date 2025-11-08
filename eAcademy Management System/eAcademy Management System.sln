@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eAcademy Management System", "eAcademy Management System\eAcademy Management System.csproj", "{7FB3E8B7-3A4C-4AD0-A692-90B5B50FC8A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FB3E8B7-3A4C-4AD0-A692-90B5B50FC8A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FB3E8B7-3A4C-4AD0-A692-90B5B50FC8A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FB3E8B7-3A4C-4AD0-A692-90B5B50FC8A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FB3E8B7-3A4C-4AD0-A692-90B5B50FC8A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03FF7125-0CF4-4DEE-8923-9EE9BDB1EAD1}
+	EndGlobalSection
+EndGlobal

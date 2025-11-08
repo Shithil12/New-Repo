@@ -1,0 +1,13 @@
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\bin\Debug\eAcademy Management System.exe.config
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\bin\Debug\eAcademy Management System.exe
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\bin\Debug\eAcademy Management System.pdb
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy Management System.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy_Management_System.Properties.Resources.resources
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy Management System.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy Management System.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy Management System.exe
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy Management System.pdb
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy Management System.exe.config
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy_Management_System.Registration_Form.resources
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy_Management_System.ForgotForm.resources
+C:\Users\HP\source\repos\eAcademy Management System\eAcademy Management System\obj\Debug\eAcademy_Management_System.LoginForm.resources
